@@ -1072,6 +1072,7 @@
 	"apiKeyExpiresOn": "过期于 %s",
 	"apiKeyExpired": "已过期",
 	"apiKeyNeverExpires": "永不过期",
+	"apiKeyLastUsedLabel": "Last used",
 	"apiKeyLastUsed": "Last used %s",
 	"apiKeyLastUsedToday": "Last used today",
 	"apiKeyLastUsedYesterday": "Last used yesterday",
