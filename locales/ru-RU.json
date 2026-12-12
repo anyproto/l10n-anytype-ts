@@ -1072,6 +1072,7 @@
 	"apiKeyExpiresOn": "Действует до %s",
 	"apiKeyExpired": "Истёк",
 	"apiKeyNeverExpires": "Без срока",
+	"apiKeyLastUsedLabel": "Last used",
 	"apiKeyLastUsed": "Last used %s",
 	"apiKeyLastUsedToday": "Last used today",
 	"apiKeyLastUsedYesterday": "Last used yesterday",
