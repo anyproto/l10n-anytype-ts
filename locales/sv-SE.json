@@ -1072,6 +1072,7 @@
 	"apiKeyExpiresOn": "Upphör %s",
 	"apiKeyExpired": "Har upphört",
 	"apiKeyNeverExpires": "Upphör aldrig",
+	"apiKeyLastUsedLabel": "Last used",
 	"apiKeyLastUsed": "Last used %s",
 	"apiKeyLastUsedToday": "Last used today",
 	"apiKeyLastUsedYesterday": "Last used yesterday",
