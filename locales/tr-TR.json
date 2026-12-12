@@ -1072,6 +1072,7 @@
 	"apiKeyExpiresOn": "Süre sonu %s",
 	"apiKeyExpired": "Süresi doldu",
 	"apiKeyNeverExpires": "Süresi asla dolmaz",
+	"apiKeyLastUsedLabel": "Last used",
 	"apiKeyLastUsed": "Last used %s",
 	"apiKeyLastUsedToday": "Last used today",
 	"apiKeyLastUsedYesterday": "Last used yesterday",
