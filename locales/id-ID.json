@@ -2309,7 +2309,7 @@
 	"menuSyncStatusDeviceKind2": "Tablet",
 	"menuSyncStatusDeviceKind3": "Laptop",
 	"menuSyncStatusDeviceKind4": "Desktop",
-	"menuSyncStatusDeviceKind5": "Server",
+	"menuSyncStatusDeviceKind5": "Peladen",
 	"menuSyncStatusNetworkStatus": "Status",
 	"menuSyncStatusNetworkConnection": "Koneksi",
 	"menuSyncStatusNetworkNodes": "%s %s",
